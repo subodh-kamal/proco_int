@@ -1,0 +1,1 @@
+# Total of 21 directories containing HTML, CSS, JS, React, Redux
